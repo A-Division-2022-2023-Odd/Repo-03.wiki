@@ -1,7 +1,7 @@
 # NEED STATEMENT
 Vindya hostel is in need of cloth folding machine to ease their work
-Sl. NO|COMPONENTS USED|Fuctions|Materials|Description|
-|-----|---------------|--------------------|-----------|---------|
+Sl. NO|COMPONENTS USED|Fuctions|Materials|Description|links|
+|-----|---------------|--------------------|-----------|---------|--------|
 |1|Switch ON OFF|Switch on and off the electrical current that flows for the process of folding the cloth|Plastic|
 |2|Arduino|Programs can be loaded on to it form the easy to use Arduino computer program|-Electric component -Plastic|
 |3|Servo motor|A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position,velocity and acceleration|-Electric component -Plastic|
