@@ -1,3 +1,4 @@
+# CLOTH FOLDING MACHINE 
 A cloth-folding machine or cloth-folding robot is a machine
 An industrial cloth folding machine with manual feeding.
 
