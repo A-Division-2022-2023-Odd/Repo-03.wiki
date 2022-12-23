@@ -27,16 +27,16 @@
 ||Cost|Datum|
 |2|Safety|+|no risk|
 ||Ease To Use|+|less manual work|
-||Durability|++|
-||battery backup|-|
+||Durability|++|Being able to last long Time without damaging|
+||battery backup|-|Limited Flipping Capabilities|
 ||Cost|-|bit expensive|
 |3|Safety|+|riskless|
 ||Ease To Use|+|parts used are handy|
-||Durability|-|
-||Looks/Aesthetics|+|
+||Durability|-|material used is of less strength|
+||batery bakup|-|Shorter life of Battery|
 ||Cost|-|costs more|
 |4|Safety|+|protective|
-||Ease To Use|+|verry easy to use|
-||Durability|-|
-||battery backup|-|
+||Ease To Use|+|very easy to use|
+||Durability|-|works with weak strength|
+||battery backup|-|cannot use for Long time|
 ||Cost|-|cost effective|
