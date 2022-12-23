@@ -77,4 +77,8 @@ Sl. NO|COMPONENTS USED|Fuctions|Materials|Description|
 |3|Servo motor|A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position,velocity and acceleration|-Electric component -Plastic|
 |4|Board|Base for clothes folder and handle to grip|Plastic board|1.5ft*1.5ft*1.5ft
 |5|Male to male jumper wire|Jumper wires are used for making connections between bread board and arduino's header pins|Plastic|
+# working prototype video
+1.Working prototype video of cloth folding machine: (https://youtu.be/rhWaHSUVGco)
+
+2.Working prototype video of cloth folding machine (https://youtu.be/C76osXtpLeM)
 
