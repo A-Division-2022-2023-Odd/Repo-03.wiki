@@ -3,7 +3,7 @@
 |----------|-------|
 |Safety|8|
 |Ease To Use|8|
-|Portability|6|
+|Durability|6|
 |Batery Backup|7|
 |Cost|6|
 # Pugh chart for the alternative designs
