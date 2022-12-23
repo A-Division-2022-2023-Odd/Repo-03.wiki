@@ -28,12 +28,12 @@
 |2|Safety|+|no risk|
 ||Ease To Use|+|less manual work|
 ||Durability|++|Being able to last long Time without damaging|
-||battery backup|-|Limited Flipping Capabilities|
+||battery backup|-|Shorter Life of Battery|
 ||Cost|-|bit expensive|
 |3|Safety|+|riskless|
 ||Ease To Use|+|parts used are handy|
 ||Durability|-|material used is of less strength|
-||batery bakup|-|Shorter life of Battery|
+||batery bakup|-|limit of usage of Battery|
 ||Cost|-|costs more|
 |4|Safety|+|protective|
 ||Ease To Use|+|very easy to use|
