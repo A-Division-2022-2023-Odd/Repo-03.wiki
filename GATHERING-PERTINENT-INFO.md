@@ -82,3 +82,8 @@ Sl. NO|COMPONENTS USED|Fuctions|Materials|Description|
 
 2.Working prototype video of cloth folding machine (https://youtu.be/C76osXtpLeM)
 
+3.WORKING PROTOTYPE VIDEO : (https://youtu.be/tm4zm0hK72k)
+
+4.WORKING PROTOTYPE VIDEO : (https://youtu.be/cv7y2n0fOhw)
+
+
