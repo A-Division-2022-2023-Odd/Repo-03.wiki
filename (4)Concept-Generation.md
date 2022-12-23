@@ -8,7 +8,11 @@
 |5|storage of clothes|dispense the cloth from conveyor belt to storage box|
 |6|Indication of dispense|Indicate after dispense|
 
+# "Function Tree"
+
 ![image](https://user-images.githubusercontent.com/119607564/209325616-84c10dd9-648b-46c1-bd67-f814468f42bc.png)
+
+# Morphological chart
 
 ![image](https://user-images.githubusercontent.com/119607564/209327900-1a37764d-5490-459d-abc9-946c3d9bdb44.png)
 
