@@ -8,13 +8,22 @@
 |5|storage of clothes|dispense the cloth from conveyor belt to storage box|
 |6|Indication of dispense|Indicate after dispense|
 
-# "Function Tree"
+# Function Tree
 
 ![image](https://user-images.githubusercontent.com/119607564/209325616-84c10dd9-648b-46c1-bd67-f814468f42bc.png)
 
 # Morphological chart
 
 ![image](https://user-images.githubusercontent.com/119607564/209327900-1a37764d-5490-459d-abc9-946c3d9bdb44.png)
+
+# Generated Concept
+|Sl.no|Subfunctions|Concept 1|Concept 2|Concept 3|Concept4|
+|-----|------------|---------|---------|---------|--------|
+|1|_Sense the clothes_|IR sensor|thermistor|touch sensor|ultrasonic sensor|
+|2|_Mechanism of Foldings_|DC motors|stepper motors|servo motors|
+|3|_Dispense the Clothes_|Conveyer belt|board flip dispense|Slide Dispense|
+|4|_Store the clothes_|Basket|Slide Storage|
+|5|_Indications_|Beep sound|Green light-Indication of Start|Vibration mode|Red light-indication of Stop/indicate the clothes get dispensed|
 
 
 # Designs
