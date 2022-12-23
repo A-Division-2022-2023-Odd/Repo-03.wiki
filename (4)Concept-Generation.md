@@ -1,3 +1,13 @@
+# List of functions
+|Team3|Function from user perspective|Function from designer perspective|
+|------|------------------------------|-------------------------|
+|1|Turn on the system|Indicate the system is on|
+|2|Place the clothes|Sense the clothes|
+|3|Start Folding|Start Flipping of the Board|
+|4|Dispense the clothes|dispense the clothes through conveyor belt|
+|5|storage of clothes|dispense the cloth from conveyor belt to storage box|
+|6|Indication of dispense|Indicate after dispense|
+
 # Designs
 ## concept 1
 ![1671786371397](https://user-images.githubusercontent.com/119342581/209307230-d89e3ee5-342e-4209-9474-655a19533295.jpg)
