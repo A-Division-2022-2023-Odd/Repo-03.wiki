@@ -15,8 +15,7 @@ The process flow of a laundry usually are, washing, drying
 and folding thus an idea of a machine that can fold clothes are
 presented in here, among many categories of clothing, the Tshirt is chosen as a test focus and the project is conducted
 based on the T-shirt folding flow based on Fig below.
-
-Figure : 
+ 
 Figure shows the idea on how the t-shirt folding machine will
 fold the t-shirt; the picture on the left shows the shirt is placed
 front to back (shows as the dotted line of the collar and
@@ -37,7 +36,39 @@ for the system, and interface the hardware to a dc gear motor.
 material. The KEIL software is used to design the circuit and
 run the simulation. This project only focuses on folding tshirts as the test focus.
 # Importance of cloth folding machine
+For example, folding your articles of Benefits to folding laundryclothing allows for you to have much more room to store them. Whether you are putting laundry away in a drawer, or packing up for a trip, you will be provided much more volume by reducing the amount of space each individual article takes up. This way, it is easy to store everything in one contained area, rather than having to find a new spot to put away the clothes that wouldn’t fit with the rest.
+
+Folding greatly reduces the amount of wrinkles and creases in your laundry. When you go out in a new shirt or pair of pants, you want to look your best. Wrinkled-up clothing makes the wearer look disheveled and harder to take seriously. Wearing smooth, properly folded attire both looks good and feels right.
+
+Organization is key for a peaceful daily routine, and folding your clothes is a key part of organizing. Folded clothes in a stack are easy to access, and to group together with articles of a similar nature. This process will make your life much easier than attempting to locate a certain piece of clothing in an unmanageable pile.
 # Working componets of an cloth folding machine
+
+Power Supply
+The power supply block consists of four 3.7 V rechargeable lithium-ion batteries, two voltage
+regulators and a protection circuit. The lithium-ion batteries are the power source of the project.
+The protection circuit has both under-voltage and over-voltage protection to handle the overcharge and over-discharge of the battery. The first type of voltage regulators step down the
+battery voltage to 5.8 V to supply the servo motors; while the second type of voltage regulator
+steps down the battery voltage to 5 V to supply the control unit, sensing unit and user interface.
+
+Sensing Unit
+The sensing unit consists one IR sensor.the PIR sensor checks for
+the user’s hands and arms in the board area.sensors were specifically customized to meet
+the requirements of this folding the clothes
+
+User Interface
+The user interface includes a RGB LED and a reset button. The LED can change colors to
+indicate the operating status of the folding machine for the user. The reset button enables the user
+to reset the current operation when the machine enters an error state.
+
+Mechanical
+The mechanical unit consists of three servo motors, which provide high torques to flip the plastic
+boards during the folding process. We opened each servo motor and soldered an extra wire on
+the motor driver to get the feedback signal.
+
+Control Unit
+The control unit is a single ATMEGA 328P chip, which includes a flash memory that stores the
+operation code. This chip can interpret signals from other blocks and send corresponding
+commands to each module. The software code is written in Arduino programming language. 
 # Components used for cloth folding machine
 Sl. NO|COMPONENTS USED|Fuctions|Materials|Description|
 |-----|---------------|--------------------|-----------|---------|
