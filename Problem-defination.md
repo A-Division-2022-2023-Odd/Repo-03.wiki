@@ -1,3 +1,4 @@
+# Identifying Objective,Function and Constraints
 |sl. no|Questions|Answers|OCF|
 |-----|---------|-------|------|
 |1|What should be the budget of the machine?|Six thousand Rupees only|constraint|	
@@ -7,10 +8,24 @@
 |5|Machine should be Portable or non-portable?|Portable|objective|		
 |6|What should be the size of the product?|1.5feet*1.5feet*1.5feet|constraint|
 |7|Weight of the machine?|Lightweight|constraint|
-|8|Colour of the machine|Should be attractive|yes|
-|9|Backup Battery|yes|objective|			
-|11|Safe system?|yes|yes|		
-|12|Should it store clothes after folding?|yes|yes
-|13|Should it dispense the clothes?|yes|yes|					
-|14|Any other features?|folding should be quick|yes|	
-|15|Any indications?|indicate after folding clothes|yes|
+|8|Backup Battery|yes|objective|			
+|9|Safe system?|yes|objective|		
+|10|Should it store clothes after folding?|yes|function|
+|11|Should it dispense the clothes?|yes|function|					
+|12|Any other features?|folding should be quick|function|	
+|13|Any indications?|indicate after folding clothes|function|
+|14|Manual on and off|yes|objective|
+
+# Problem defination
+Hostel is in need of cloth folding machine to fold clothes like t-shitrs
+we are building a cloth folding machine
+It fold clothes perfectly and lesser the burden of students of the hostel
+The machine folds clothes compactly and orderly
+###  Objectives
+We designed a cloth folding machine,that the machine folds clothes like t-shirts,and has the warranty of 3 months it is portable lightweight
+it also has a backup battery,It is safe system.
+### Functions
+Our cloth folding machine is a semi automatic machine we are building it in such way that it can store clothes after folding,it also dispense the clothes to the storage basket.
+###   Constraints
+The budget of the machine is 6000
+And the machine should be the size of 1.5feet wide,1.5feet of length and 1.5 feet of height. 
