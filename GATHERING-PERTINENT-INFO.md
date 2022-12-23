@@ -1,5 +1,6 @@
 # NEED STATEMENT
 Vindya hostel is in need of cloth folding machine to ease their work
+# Components used for cloth folding machine
 Sl. NO|COMPONENTS USED|Fuctions|Materials|Description|
 |-----|---------------|--------------------|-----------|---------|
 |1|Switch ON OFF|Switch on and off the electrical current that flows for the process of folding the cloth|Plastic|
