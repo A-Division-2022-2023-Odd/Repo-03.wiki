@@ -1,6 +1,6 @@
 # NEED STATEMENT
 Vindya hostel is in need of cloth folding machine to ease their work
-# Introduction to cloth foldingmachine
+# Introduction to cloth folding machine
 People nowadays have been living with tight schedule in their
 daily life. Household chorus despite gender discrepancy has
 been a burden for many. Among the entire chorus that are
