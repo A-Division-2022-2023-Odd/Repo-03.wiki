@@ -1,4 +1,7 @@
-# Identifying Objective,Function and Constraints
+# Need Statement:
+Vindya hostel is in need of Cloth Folding Machine to Ease their Work.
+
+#1.1 question and Answer
 |sl. no|Questions|Answers|OCF|
 |-----|---------|-------|------|
 |1|What should be the budget of the machine?|Six thousand Rupees only|constraint|	
@@ -7,16 +10,34 @@
 |4|How should be the machine,semi-automatic,automatic or manual?|Semi-automatic|function|	
 |5|Machine should be Portable or non-portable?|Portable|objective|		
 |6|What should be the size of the product?|1.5feet*1.5feet*1.5feet|constraint|
-|7|Weight of the machine?|Lightweight|constraint|
-|8|Backup Battery|yes|objective|			
-|9|Safe system?|yes|objective|		
-|10|Should it store clothes after folding?|yes|function|
-|11|Should it dispense the clothes?|yes|function|					
+|7|what should be the Weight of the machine?|Lightweight|Objective|
+|8|Do you want Backup Battery|yes|objective|			
+|9|Do you want Safe system?|yes|objective|		
+|10|Should it dispense the clothes?|yes|function|
+|11|Should it store the clothes after folding?|yes|function|					
 |12|Any other features?|folding should be quick|function|	
-|13|Any indications?|indicate after folding clothes|function|
-|14|Manual on and off|yes|objective|
+|13|Any indications?|indicate after folding the clothes|function|
+|14|Do you want Automatic/Manual on and off|Manual|objective|
 
-# Problem defination
+# 1.2 Basic survey and Requirements
+|Sl.no|Observation from surveys|Requirements|
+|------|-----------------------|--------------|
+|1|Weight of machine|it should be Easy to carry and transportable|
+|2|Cost|Machine should be built with minimum budget|
+|3|Materials to be used|Materials used to build is lightweight|
+|4|No of clothes to be folded|the machine should fold one cloth at a time|
+
+# 1.3 identifying Clients Objectives
+step 1:Prepare a list of Design Objectives
+|Sl.no|objectives|
+|------|----------|
+|1|Machine should be Semi-automatic|
+|2|machine should be Portable|
+|3|Machine should be user-friendly|
+|4|machine should have Backup Battery|
+
+
+# Problem definition
 Hostel is in need of cloth folding machine to fold clothes like t-shitrs
 we are building a cloth folding machine
 It fold clothes perfectly and lesser the burden of students of the hostel
