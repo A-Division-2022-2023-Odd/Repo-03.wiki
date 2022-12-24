@@ -35,6 +35,16 @@ for the system, and interface the hardware to a dc gear motor.
 4 dc gear motors are used to control the motion of the folding
 material. The KEIL software is used to design the circuit and
 run the simulation. This project only focuses on folding tshirts as the test focus.
+
+# Table:Information Collected by Various Sources
+|Sl. NO|Components or parts Used|Functions|Materials|Description|
+|-----|-------------------------|-----------|-----------|---------|
+|1|Switch ON OFF|Switch on and off the electrical current that flows for the process of folding the cloth|Plastic|
+|2|Arduino|Programs can be loaded on to it form the easy to use Arduino computer program|-Electric component -Plastic|
+|3|Servo motor|A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position,velocity and acceleration|-Electric component -Plastic|
+|4|Board|Base for clothes folder and handle to grip|Plastic board|1.5ft*1.5ft*1.5ft
+|5|Male to male jumper wire|Jumper wires are used for making connections between bread board and arduino's header pins|Plastic|
+
 # Importance of cloth folding machine
 For example, folding your articles of Benefits to folding laundryclothing allows for you to have much more room to store them. Whether you are putting laundry away in a drawer, or packing up for a trip, you will be provided much more volume by reducing the amount of space each individual article takes up. This way, it is easy to store everything in one contained area, rather than having to find a new spot to put away the clothes that wouldn’t fit with the rest.
 
@@ -69,14 +79,8 @@ Control Unit
 The control unit is a single ATMEGA 328P chip, which includes a flash memory that stores the
 operation code. This chip can interpret signals from other blocks and send corresponding
 commands to each module. The software code is written in Arduino programming language. 
-# Components used for cloth folding machine
-Sl. NO|COMPONENTS USED|Fuctions|Materials|Description|
-|-----|---------------|--------------------|-----------|---------|
-|1|Switch ON OFF|Switch on and off the electrical current that flows for the process of folding the cloth|Plastic|
-|2|Arduino|Programs can be loaded on to it form the easy to use Arduino computer program|-Electric component -Plastic|
-|3|Servo motor|A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position,velocity and acceleration|-Electric component -Plastic|
-|4|Board|Base for clothes folder and handle to grip|Plastic board|1.5ft*1.5ft*1.5ft
-|5|Male to male jumper wire|Jumper wires are used for making connections between bread board and arduino's header pins|Plastic|
+
+
 # working prototype video
 1.Working prototype video of cloth folding machine: (https://youtu.be/rhWaHSUVGco)
 
