@@ -1,11 +1,11 @@
 # Assign weights to the objectives
 |Objectives|Weights|
 |----------|-------|
-|Safety|8|
-|Ease To Use|8|
-|Durability|6|
-|Batery Backup|7|
-|Cost|6|
+|T-shirt fold ||
+|portable||
+|safty||
+|Batery Backup||
+|manual on and of||
 # Pugh chart for the alternative designs
 |Design objectives|Weights|Concept 1|Concept 2|Concept 3|Concept 4|
 |---------|-------|--------|---------|---------|---------|
