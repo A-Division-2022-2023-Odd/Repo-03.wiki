@@ -1,42 +1,42 @@
 # Assign weights to the objectives
 |Objectives|Weights|
 |----------|-------|
-|T-shirt fold ||
-|portable||
-|safty||
-|Batery Backup||
-|manual on and of||
+|T-shirt folding type|8|
+|portable|8|
+|safe system|6|
+|Backup battery|8|
+|manual on and off|6|
 # Pugh chart for the alternative designs
 |Design objectives|Weights|Concept 1|Concept 2|Concept 3|Concept 4|
 |---------|-------|--------|---------|---------|---------|
-|Safety|8|Datum|+|+|+|
-|Easy to Use|8|Datum|+|+|+|
-|Durability|6|Datum|++|-|-|
-|Looks/Asthetics|8|Datum|-|+|-|
-|Cost|6|Datum|-|-|-|
+|T-shirt Folding Type|8|Datum|+|+|+|
+|Portable|8|Datum|+|+|+|
+|Safe system|6|Datum|++|-|-|
+|Bakup battery|8|Datum|-|+|-|
+|Manual On and Off|6|Datum|-|-|-|
 |Score(-)||0|13|12|19|
 |Score(+)||0|28|23|16|
 |Total||0|15|11|-3|
 # Justifications
 |Design No.|Objective|Score Allocated|Justification for the score|
 |----------|----------|--------------|-------------------------|
-|1|Safety|Datum|
-||Ease To Use|Datum|
-||Durability|Datum|
-||Looks/Aesthetics|Datum|
-||Cost|Datum|
-|2|Safety|+|no risk|
-||Ease To Use|+|less manual work|
-||Durability|++|Being able to last long Time without damaging|
-||battery backup|-|Shorter Life of Battery|
-||Cost|-|bit expensive|
-|3|Safety|+|riskless|
-||Ease To Use|+|parts used are handy|
-||Durability|-|material used is of less strength|
-||batery bakup|-|limit of usage of Battery|
-||Cost|-|costs more|
-|4|Safety|+|protective|
-||Ease To Use|+|very easy to use|
-||Durability|-|works with weak strength|
-||battery backup|-|cannot use for Long time|
-||Cost|-|cost effective|
+|1|T-shirt Folding Type|Datum|
+||Portable|Datum|
+||Safe system|Datum|
+||Bakup Battery|Datum|
+||Manual On and Off|Datum|
+|2|T-shirt Folding Type|+|Neatly|
+||portable|+|Easy to carry|
+||Safe system|++|Being able to last long Time without damaging|
+||backup battery|-|Shorter Life of Battery|
+||Manual On and Off|-|little Difficult|
+|3|T-shirt Folding type|+|Quickly|
+||Portable|+|parts used are handy|
+||Safe system|-|material used is of less strength|
+||bakup battery|-|limit of usage of Battery|
+||Manual on and off|-|by manual|
+|4|T-shirt folding Type|+|Fastly|
+||Portable|+|very easy to use|
+||Safe system|-|works with weak strength|
+||backup battery|-|cannot use for Long time|
+||Manual On and off|-|Automatic but costlier|
