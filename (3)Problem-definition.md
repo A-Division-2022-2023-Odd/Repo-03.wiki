@@ -46,7 +46,23 @@ The machine folds clothes compactly and orderly
 We designed a cloth folding machine,that the machine folds clothes like t-shirts quickly,and has the warranty of minimum 3 months and it is portable, lightweight
 it also has a backup battery,and It is safe system.
 ### Functions
+|sl.no|Functions|
+|----|---------|
+|1||
+|2||
+|3||
+|4||
+|5||
+
 Our cloth folding machine is a semi automatic machine,we are building it in such a way that it can store clothes after folding,it also dispense the clothes to the storage basket.
 ###   Constraints
+|Sl.no|constraints|
+|---|-----------|
+|1||
+|2||
+|3||
+|4||
+|5||
+
 The budget of the machine is Rs.6000
 And the size of the Machine is of 1.5feet of width,1.5feet of length and 1.5 feet of height. 
