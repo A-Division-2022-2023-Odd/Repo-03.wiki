@@ -1,5 +1,5 @@
-# NEED STATEMENT
-Vindya hostel is in need of cloth folding machine to ease their work
+# Need Statement
+"Vindya hostel" is in need of cloth folding machine to ease their work
 # Introduction to cloth folding machine
 People nowadays have been living with tight schedule in their
 daily life. Household chorus despite gender discrepancy has
@@ -37,8 +37,8 @@ material. The KEIL software is used to design the circuit and
 run the simulation. This project only focuses on folding tshirts as the test focus.
 
 # Table:Information Collected by Various Sources
-|Sl. NO|Components or parts Used|Functions|Materials|Description|
-|-----|-------------------------|-----------|-----------|---------|
+|Sl. NO|Components or parts Used|Functions|Materials|Description|links|
+|-----|-------------------------|-----------|-----------|---------|--------|
 |1|Switch ON OFF|Switch on and off the electrical current that flows for the process of folding the cloth|Plastic|
 |2|Arduino|Programs can be loaded on to it form the easy to use Arduino computer program|-Electric component -Plastic|
 |3|Servo motor|A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position,velocity and acceleration|-Electric component -Plastic|
