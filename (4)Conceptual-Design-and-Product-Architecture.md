@@ -1,12 +1,14 @@
-# List of functions
-|Team3|Function from user perspective|Function from designer perspective|
-|------|------------------------------|-------------------------|
-|1|Turn on the system|Indicate the system is on|
-|2|Place the clothes|Sense the clothes|
-|3|Start Folding|Start Flipping of the Board|
-|4|Dispense the clothes|dispense the clothes through conveyor belt|
-|5|storage of clothes|dispense the cloth from conveyor belt to storage box|
-|6|Indication of dispense|Indicate after dispense|
+# Establishing Functions
+|Sl.no|Functions|
+|------|------------------------------|
+|1|Sense the Clothes|
+|2|Start Folding the clothes|
+|3|Fold quickly|
+|4|Indicate after Folding is over|
+|5|Dispnse the Clothes|
+|6|Indicate after Dispensing|
+|7|Store the Clothes|
+|8|Indicate the Process Completion|
 
 # Function Tree
 
