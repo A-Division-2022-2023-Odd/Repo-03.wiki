@@ -40,3 +40,16 @@
 ||Safe system|-|works with weak strength|
 ||backup battery|-|cannot use for Long time|
 ||Manual On and off|-|Automatic but costlier|
+
+# Functional Clustering
+
+![image](https://user-images.githubusercontent.com/119607564/209481622-cfab99b1-c584-41d6-aded-2214a1d8adad.png)
+
+# Subsystems Identified
+|Sl.no|Subsystems|
+|-----|-----------|
+|1|cloth Sensing unit|
+|2|Cloth folding unit|
+|3|Cloth Dispensing Unit|
+|4|Cloth storage unit|
+|5|Indications|
