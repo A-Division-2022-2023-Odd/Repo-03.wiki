@@ -39,7 +39,7 @@ run the simulation. This project only focuses on folding tshirts as the test foc
 # Table:Information Collected by Various Sources
 |Sl. NO|Components or parts Used|Mechanism or Working Principle|Materials|links|
 |-----|-------------------------|-------------------------------|---------|---------|
-|1|Switches to turn ON OFF|Switch on and off the electrical current that flows for the process of folding the cloth|Plastic||
+|1|Switches to turn ON OFF|Switch on and off the electrical current that flows for the process of folding the cloth|Plastic|https://youtu.be/vkcJy7h9Dms|
 |2|Arduino|Programs can be loaded on to it form the easy to use Arduino computer program|-Electric component -Plastic|https://youtu.be/fJWR7dBuc18|
 |3|Servo motor|A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position,velocity and acceleration|-Electric component -Plastic|https://youtu.be/ditS0a28Sko|
 |4|Board|Base for clothes folder and handle to grip|Plastic board|1.5ft*1.5ft*1.5ft https://youtu.be/uvHfOHRVqIY|
@@ -81,15 +81,6 @@ operation code. This chip can interpret signals from other blocks and send corre
 commands to each module. The software code is written in Arduino programming language. 
 
 
-# working prototype video
-1.Working prototype video of cloth folding machine: (https://youtu.be/rhWaHSUVGco)
-
-2.Working prototype video of cloth folding machine (https://youtu.be/C76osXtpLeM)
-
-3.WORKING PROTOTYPE VIDEO : (https://youtu.be/tm4zm0hK72k)
-
-4.WORKING PROTOTYPE VIDEO : (https://youtu.be/cv7y2n0fOhw)
-
 # Design 1
 **Sumanth Manjunath Shetty,**
 **Roll no:140**
@@ -117,7 +108,7 @@ Working prototype video of cloth folding machine:(https://youtu.be/rhWaHSUVGco)
 
 ![image](https://user-images.githubusercontent.com/119607564/209479775-144f75af-4140-4e30-bbeb-d2e713385fdf.png)
 
-cloth Folding Maxhine:The user clips the piece of clothing on two hooks and the item is pulled into the machine. Then a series of rollers and arms moves in all directions to straighten and fold it. The machine can fold shirts, tops, trousers and dresses, but not small pieces of clothing like underwear or large items like sheets.
+cloth Folding Maxhine:The user clips the piece of clothing on two hooks and the item is pulled into the machine. Then a series of rollers and arms moves in all directions to straighten and fold it. The machine can fold shirts, but not large items like sheets.
 This project introduces the design process and design results of a cloth folding machine. Since
 clothes folding is always a tedious process for most people, it is a good idea to produce a
 machine that can reduce the work and time of folding clothes. The cloth folding machine is
@@ -181,3 +172,19 @@ Tape the top half of the panels together. Grab a roll of masking tape or duct ta
 Your T-shirt folder will need to fold upwards, which is why you need to leave a gap at the bottom of the panels.
 
 Working prototype video (https://youtu.be/tm4zm0hK72k)
+
+# # **working prototype video**
+The final product succeeded in folding half of the shirt. The flipping board on the left worked
+well and folded the left half of the shirt, while the other half of the shirt was not folded because
+the flipping board on the right side did not rotate to a large enough degree and the angular
+velocity did not reach a certain value. The performance can be improved by changing the
+dimensions and positions of the gear-crank mechanism to rotate the right flipping board by a
+larger degree.
+
+1.Working prototype video of cloth folding machine: (https://youtu.be/rhWaHSUVGco)
+
+2.Working prototype video of cloth folding machine (https://youtu.be/C76osXtpLeM)
+
+3.WORKING PROTOTYPE VIDEO : (https://youtu.be/tm4zm0hK72k)
+
+4.WORKING PROTOTYPE VIDEO : (https://youtu.be/cv7y2n0fOhw)
