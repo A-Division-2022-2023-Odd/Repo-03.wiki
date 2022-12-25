@@ -43,26 +43,33 @@ we are building a cloth folding machine
 It fold clothes perfectly and lesser the burden of students of the hostel
 The machine folds clothes compactly and orderly
 ###  Objectives
+|Sl.no|objectives|
+|-----|----------|
+|1|Machine should be Semi-automatic|
+|2|machine should be Portable|
+|3|Machine should be user-friendly|
+|4|machine should have Backup Battery|
+
 We designed a cloth folding machine,that the machine folds clothes like t-shirts quickly,and has the warranty of minimum 3 months and it is portable, lightweight
 it also has a backup battery,and It is safe system.
 ### Functions
 |sl.no|Functions|
-|----|---------|
-|1||
-|2||
-|3||
-|4||
-|5||
+|-----|-----------|
+|1|Machin shuold be semi-automatic|
+|2|Dispence the cloths|
+|3|Store the cloth after the folding|
+|4|Other features|
+|5|Indication|
 
 Our cloth folding machine is a semi automatic machine,we are building it in such a way that it can store clothes after folding,it also dispense the clothes to the storage basket.
 ###   Constraints
 |Sl.no|constraints|
-|---|-----------|
-|1||
-|2||
-|3||
-|4||
-|5||
+|-----|-----------|
+|1|Warranty of the machin|
+|2|Size of the product
+|3|Budget of the machin|
+|4|
+|5|
 
 The budget of the machine is Rs.6000
 And the size of the Machine is of 1.5feet of width,1.5feet of length and 1.5 feet of height. 
