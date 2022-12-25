@@ -63,5 +63,5 @@ Our cloth folding machine is a semi automatic machine,we are building it in such
 |4|It must Fold Quickly
 
 # Problem definition 1.3c
-And the size of the Machine is of 1.5feet of width,1.5feet of length and 1.5 feet of height. We designed a cloth folding machine,that the machine folds clothes like t-shirts quickly,and has the warranty of minimum 3 months.The budget of the machine is Rs.6000,and it is portable, lightweight
+And the size of the Machine is of 1.5feet of width,1.5feet of length and 1.5 feet of height. We designed a cloth folding machine,that the machine folds clothes like t-shirts quickly,and has the warranty of 2 years.The budget of the machine is Rs.6000,and it is portable, lightweight
 it also has a backup battery,and It is made of safe system.
