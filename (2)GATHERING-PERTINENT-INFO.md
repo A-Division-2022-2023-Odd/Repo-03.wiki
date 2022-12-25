@@ -90,6 +90,81 @@ commands to each module. The software code is written in Arduino programming lan
 
 4.WORKING PROTOTYPE VIDEO : (https://youtu.be/cv7y2n0fOhw)
 
+# Design 1
+**Sumanth Manjunath Shetty,**
+**Roll no:140**
+
+![image](https://user-images.githubusercontent.com/119607564/209479896-02e527e0-23f1-48a2-aabd-feba0fd608ab.png)
+
+This is the Cloth folding Machine,Automatic Folding Machine FX23: Fx23 is an automatic folding platform that can easily fold
+lots of clothes in a short time. It is really easy to operate with just two buttons. One of its strong
+merits is that it can stack those folded clothes after. However, it is an industrial product not
+suited for a household environment.
+FoldiMate: FoldiMate Folding Machine is a robotic clothes folding machine which can easily
+handle most of types of clothes including pants, shirts and towels with its easy clipping function.
+Moreover, FoldiMate enables internet connection which largely improves user experience. One
+drawback is that it is not available yet and is costly
+For ease of manufacturing, our design consists of several parts that can be easily created and
+assembled. The final prototype was improved from the rough design such as: Instead of a bottom
+and top for the casing, the prototype is held by four vertical boards, which can hold the flipping
+boards on top with ease and are also much easier to be manufactured.
+
+Working prototype video of cloth folding machine:(https://youtu.be/rhWaHSUVGco)
+
+# Design 2
+**Snehaaparna Elakolagad,**
+**Roll no:117**
+
+![image](https://user-images.githubusercontent.com/119607564/209479775-144f75af-4140-4e30-bbeb-d2e713385fdf.png)
+
+cloth Folding Maxhine:The user clips the piece of clothing on two hooks and the item is pulled into the machine. Then a series of rollers and arms moves in all directions to straighten and fold it. The machine can fold shirts, tops, trousers and dresses, but not small pieces of clothing like underwear or large items like sheets.
+This project introduces the design process and design results of a cloth folding machine. Since
+clothes folding is always a tedious process for most people, it is a good idea to produce a
+machine that can reduce the work and time of folding clothes. The cloth folding machine is
+designed and produced by a group of three engineering students. The final product is designed
+for household use and is intended to compete against similar existing products. The design
+process includes research in background information and relevant standards, needs specification,
+concept generation and selection, and engineering analysis. The prototype was built based on
+calculations and simulations in Solidworks. The design uses several combinations of gears and
+cranks to flip the boards and thus fold the clothes that is put on the platform by the user. The
+final product achieved several of the performance goals, including completing one cycle in less
+than 20 seconds, less than 20 pounds, completing ten cycles consecutively without failure and
+having at least two folding patterns. The major problem of this final product is that it did not fold
+the clothes in a good shape and it could not switch patterns automatically. Further improvements
+could still be done.We used a stepper motor to drive gear combinations to flip boards of two sides. The left boards
+is to be set to flip first. When left board falls down, the right board goes up. In addition, the
+stepper motor is set to have a 7 seconds lag between two full cycles. In addition, the whole
+design, manufacturing, and assembly are finished in time as they were planned on our project
+Gantt Chart.
+
+Working prototype video of cloth folding machine:https://youtu.be/gGlLr4Ftdfc
+
+# Design 3
+**Vamshika Gujjal,**
+**Roll no:118**
+
+![image](https://user-images.githubusercontent.com/119607564/209479980-6f948bd7-2e13-4e08-a085-33212603c8a9.png)
+
+This machine consists of a hanger (or several) which can fold inside and down in the middle and
+in the parts where the shoulders of the T-shirt are. The hanger can travel along a sloped rail to a
+U-shaped gate which can move up. The shape of the gate will fold the shirt (and the hanger)
+widthwise close to the shoulders while the upward motion of the gate will fold the shirt
+lengthwise. The hanger will now collapse completely, dropping the shirt onto a slide which leads
+to a basket below.
+Under the budget of 6000rs, the final expense was successfully controlled to be lower than the
+budget. We bought cheap boards from HomeDepot and also borrowed the motors from school’s
+inventory. In addition, most of the parts are cutted by laser cutter from the architecture school.
+To better help users to control the clothes folding machine, there are only two buttons on the
+machine. One button is the start button. Once the start button is pressed, the clothes folding
+machine will automatically fold either shirt or pant. The other button is switch button. Once the
+switch button is pressed, the machine will switch its folding function.
+
+WORKING PROTOTYPE VIDEO : (https://youtu.be/tm4zm0hK72k)
+
+
+# Design 4
+**Rohan Magadam,**
+**Roll no:38**
 
 ![Screenshot (18)](https://user-images.githubusercontent.com/119342581/209470215-2b957571-6b48-4f78-ba2d-8ec1ee9ebf85.png)
 
