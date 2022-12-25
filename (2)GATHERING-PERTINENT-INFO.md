@@ -39,11 +39,11 @@ run the simulation. This project only focuses on folding tshirts as the test foc
 # Table:Information Collected by Various Sources
 |Sl. NO|Components or parts Used|Mechanism or Working Principle|Materials|links|
 |-----|-------------------------|-------------------------------|---------|---------|
-|1|Switches to turn ON OFF|Switch on and off the electrical current that flows for the process of folding the cloth|Plastic|
-|2|Arduino|Programs can be loaded on to it form the easy to use Arduino computer program|-Electric component -Plastic|
-|3|Servo motor|A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position,velocity and acceleration|-Electric component -Plastic|
-|4|Board|Base for clothes folder and handle to grip|Plastic board|1.5ft*1.5ft*1.5ft
-|5|Male to male jumper wire|Jumper wires are used for making connections between bread board and arduino's header pins|Plastic|
+|1|Switches to turn ON OFF|Switch on and off the electrical current that flows for the process of folding the cloth|Plastic||
+|2|Arduino|Programs can be loaded on to it form the easy to use Arduino computer program|-Electric component -Plastic|https://youtu.be/fJWR7dBuc18|
+|3|Servo motor|A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position,velocity and acceleration|-Electric component -Plastic|https://youtu.be/ditS0a28Sko|
+|4|Board|Base for clothes folder and handle to grip|Plastic board|1.5ft*1.5ft*1.5ft https://youtu.be/uvHfOHRVqIY|
+|5|Male to male jumper wire|Jumper wires are used for making connections between bread board and arduino's header pins|Plastic|https://youtu.be/Szv1ZHo4WoY|
 
 # Importance of cloth folding machine
 For example, folding your articles of Benefits to folding laundryclothing allows for you to have much more room to store them. Whether you are putting laundry away in a drawer, or packing up for a trip, you will be provided much more volume by reducing the amount of space each individual article takes up. This way, it is easy to store everything in one contained area, rather than having to find a new spot to put away the clothes that wouldn’t fit with the rest.
