@@ -91,3 +91,18 @@ commands to each module. The software code is written in Arduino programming lan
 4.WORKING PROTOTYPE VIDEO : (https://youtu.be/cv7y2n0fOhw)
 
 
+![Screenshot (18)](https://user-images.githubusercontent.com/119342581/209470215-2b957571-6b48-4f78-ba2d-8ec1ee9ebf85.png)
+
+Cut an 8.5 in (22 cm) wide and 17 in (43 cm) long piece of cardboard. You can use a straight piece of cardboard or cut apart a cardboard box. Measure out your piece and use a box cutter to cut it out in a straight line.[[1]](https://www.wikihow.com/Make-a-T-Shirt-Folder#_note-1)
+If you wear larger than an XL size T-shirt, add 2 inches (5.1 cm) onto both measurements before you cut out your panels.
+
+Cut out 2 more identical pieces of cardboard. Grab some more cardboard and cut out and measure 2 more panels that are the same size as the first piece. Use the first piece of cardboard you cut out as a guide to make sure they’re all the same size.[[2]](https://www.wikihow.com/Make-a-T-Shirt-Folder#_note-2)
+If the panels aren’t all the same length, use your box cutter to cut off the excess until they’re even.
+
+Lay all 3 panels side by side lengthwise. Pick a flat surface, like the table or the floor, and spread your cardboard pieces out. Line the panels up lengthwise without any space in between them so they make one tall piece of cardboard.[[3]](https://www.wikihow.com/Make-a-T-Shirt-Folder#_note-3)
+If there are any gaps between the panels, your T-shirt folder might not work as well.
+
+Tape the top half of the panels together. Grab a roll of masking tape or duct tape and stick the 3 panels together so they’re still side by side. Use 2 different pieces of tape to attach them, but only tape the top half of the panels together so the bottom can still bend.[[4]](https://www.wikihow.com/Make-a-T-Shirt-Folder#_note-4)
+Your T-shirt folder will need to fold upwards, which is why you need to leave a gap at the bottom of the panels.
+
+Working prototype video (https://youtu.be/tm4zm0hK72k)
