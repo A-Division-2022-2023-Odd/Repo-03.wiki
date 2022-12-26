@@ -35,6 +35,17 @@ step 1:Prepare a list of Design Objectives
 |3|Machine should be user-friendly|
 |4|machine should have Backup Battery|
 
+# Problem definition 1.3b
+Our cloth folding machine is a semi automatic machine,we are building it in such a way that it can store clothes after folding,it also dispense the clothes to the storage basket.and it should have Other features and Machine should Indicate after folding is over and also Indicate After Dispensing.
+
+###   Constraints
+|Sl.no|constraints|
+|-----|-----------|
+|1|Warranty of the machine|
+|2|Size of the product
+|3|Budget of the machin|
+|4|It must Fold Quickly
+
 # Problem definition 1.3a
 Hostel is in need of cloth folding machine to fold clothes like t-shitrs
 we are building a cloth folding machine
@@ -50,16 +61,6 @@ The machine folds clothes compactly and orderly
 |4|Other features|
 |5|Indication|
 
-# Problem definition 1.3b
-Our cloth folding machine is a semi automatic machine,we are building it in such a way that it can store clothes after folding,it also dispense the clothes to the storage basket.and it should have Other features and Machine should Indicate after folding is over and also Indicate After Dispensing.
-
-###   Constraints
-|Sl.no|constraints|
-|-----|-----------|
-|1|Warranty of the machine|
-|2|Size of the product
-|3|Budget of the machin|
-|4|It must Fold Quickly
 
 # Problem definition 1.3c
 And the size of the Machine is of 1.5feet of width,1.5feet of length and 1.5 feet of height. We designed a cloth folding machine,that the machine folds clothes like t-shirts quickly,and has the warranty of 2 years.The budget of the machine is Rs.6000,and it is portable, lightweight
