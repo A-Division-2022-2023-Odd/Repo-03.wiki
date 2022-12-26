@@ -14,7 +14,8 @@
 ![image](https://user-images.githubusercontent.com/119607564/209325616-84c10dd9-648b-46c1-bd67-f814468f42bc.png)
 
 # Morphological chart
-![image](https://user-images.githubusercontent.com/119607564/209495930-a1ebec8b-fb8f-4766-a378-4a2e0a3e3e37.png)
+
+![image](https://user-images.githubusercontent.com/119607564/209498571-3727d281-9e10-40e1-8b1e-e6e25f54fb8a.png)
 
 
 # Generated Concept
