@@ -59,7 +59,7 @@ it also has a backup battery,and It is made of safe system.
 |sl.no|Functions|
 |-----|-----------|
 |1|Machin shuold be semi-automatic|
-|2|Dispence the cloths|
+|2|Dispense the cloths|
 |3|Store the cloth after the folding|
 |4|Other features|
 |5|Indication after sensing and indication after dispensing|
