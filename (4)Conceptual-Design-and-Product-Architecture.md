@@ -4,7 +4,7 @@
 |1|Sense the Clothes|
 |2|Start Folding the clothes|
 |3|Indicate after Folding is over|
-|4|Dispnse the Clothes|
+|4|Dispense the Clothes|
 |5|Indicate after Dispensing|
 |6|Store the Clothes|
 |7|Indicate the Process Completion|
