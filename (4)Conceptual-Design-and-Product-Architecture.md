@@ -23,9 +23,9 @@
 |Sl.no|Subfunctions|Concept 1|Concept 2|Concept 3|Concept4|
 |-----|------------|---------|---------|---------|--------|
 |1|_Sense the clothes_|IR sensor|thermistor|touch sensor|ultrasonic sensor|
-|2|_Mechanism of Foldings_|DC motors|stepper motors|servo motors|
-|3|_Dispense the Clothes_|Conveyer belt|board flip dispense|Slide Dispense|
-|4|_Store the clothes_|Basket|Slide Storage|
+|2|_Mechanism of Foldings_|DC motors|stepper motors|servo motors|Gear|
+|3|_Dispense the Clothes_|Conveyer belt|board flip dispense|Slide Dispense|Roller Conveyer|
+|4|_Store the clothes_|Basket|Slide Storage|Drawer|Plastic Storage|
 |5|_Indications_|Beep sound|Green light-Indication of Start|Vibration mode|Red light-indication of Stop/indicate the clothes get dispensed|
 
 
