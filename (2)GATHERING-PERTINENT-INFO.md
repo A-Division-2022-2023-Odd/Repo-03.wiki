@@ -1,7 +1,7 @@
 # Need Statement
 "Vindya hostel" is in need of cloth folding machine to ease their work
 # Introduction to cloth folding machine
- People nowadays have been living with tight schedule in their
+People nowadays have been living with tight schedule in their
 daily life. Household chorus despite gender discrepancy has
 been a burden for many. Among the entire chorus that are
 time and energy consuming is the part where laundries are
@@ -35,6 +35,8 @@ for the system, and interface the hardware to a dc gear motor.
 4 dc gear motors are used to control the motion of the folding
 material. The KEIL software is used to design the circuit and
 run the simulation. This project only focuses on folding tshirts as the test focus.
+***
+
 
 # Table:Information Collected by Various Sources
 |Sl. NO|Components or parts Used|Mechanism or Working Principle|Materials|links|
