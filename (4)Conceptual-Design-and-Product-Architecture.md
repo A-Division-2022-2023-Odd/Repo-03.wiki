@@ -3,12 +3,11 @@
 |------|------------------------------|
 |1|Sense the Clothes|
 |2|Start Folding the clothes|
-|3|Fold quickly|
-|4|Indicate after Folding is over|
-|5|Dispnse the Clothes|
-|6|Indicate after Dispensing|
-|7|Store the Clothes|
-|8|Indicate the Process Completion|
+|3|Indicate after Folding is over|
+|4|Dispnse the Clothes|
+|5|Indicate after Dispensing|
+|6|Store the Clothes|
+|7|Indicate the Process Completion|
 
 # Function Tree
 
