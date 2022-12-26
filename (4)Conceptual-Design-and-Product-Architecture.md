@@ -15,8 +15,8 @@
 ![image](https://user-images.githubusercontent.com/119607564/209325616-84c10dd9-648b-46c1-bd67-f814468f42bc.png)
 
 # Morphological chart
+![image](https://user-images.githubusercontent.com/119607564/209495930-a1ebec8b-fb8f-4766-a378-4a2e0a3e3e37.png)
 
-![image](https://user-images.githubusercontent.com/119607564/209327900-1a37764d-5490-459d-abc9-946c3d9bdb44.png)
 
 # Generated Concept
 |Sl.no|Subfunctions|Concept 1|Concept 2|Concept 3|Concept4|
