@@ -13,11 +13,10 @@ Vindya hostel is in need of Cloth Folding Machine to Ease their Work.
 |7|what should be the Weight of the machine?|Lightweight|Objective|
 |8|Do you want Backup Battery|yes,it should have Bakup Battery|objective|			
 |9|Do you want Safe system?|yes,Required Safe system|objective|		
-|10|Should it dispense the clothes?|Machine should Dispense the clothes|function|
-|11|Should it store the clothes after folding?|Requires storage|function|					
-|12|Any other features?|folding should be quick|function|	
-|13|Any indications?|indicate after folding the clothes/after Dispensing the Clothes|function|
-|14|Do you want Automatic/Manual on and off|Manual|objective|
+|10|Should it dispense the clothes?|Machine should Dispense the clothes|function|					
+|11|Any other features?|folding should be quick|objective|	
+|12|Any indications?|indicate after folding the clothes/after Dispensing the Clothes|function|
+|13|Do you want Automatic/Manual on and off|Manual|objective|
 
 # 1.2 Basic survey and Requirements
 |Sl.no|Observation from surveys|Requirements|
