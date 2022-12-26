@@ -27,6 +27,7 @@
 |3|_Dispense the Clothes_|Conveyer belt|board flip dispense|Slide Dispense|Roller conveyer|
 |4|_Store the clothes_|Basket|Slide Storage|Drawer|Plastic storage|
 |5|_Indications_|Beep sound|Green light-Indication of Start|Vibration mode|Red light-indication of Stop/indicate the clothes get dispensed|
+|6|Mechanism of folding|Hinge bar linkage|Six-bar linkage|Scott-Russell's|Crank-rocker|
 
 
 # Designs
