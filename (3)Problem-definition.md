@@ -39,7 +39,7 @@ step 1:Prepare a list of Design Objectives
 |7|Machine should have manual on and off system|
 
 # Problem definition 1.3a
-Design a semi automatic machine,we are building it in such a way that it can store clothes after folding,it also dispense the clothes to the storage basket.and it should have Other features and Machine should Indicate after folding is over and also Indicate After Dispensing.
+Design a semi automatic cloth folding machine,which is portable and lightweight the machine has the backup battery and safe to use with a manual on and off
 
 ###   Constraints
 |Sl.no|constraints|
@@ -49,28 +49,17 @@ Design a semi automatic machine,we are building it in such a way that it can sto
 |3|Budget of the machine|
 
 # Problem definition 1.3b
-Design a semi automatic machine,we are building it in such a way that it can store clothes after folding,it also dispense the clothes to the storage basket.and it should have Other features and Machine should Indicate after folding is over and also Indicate After Dispensing.
+Design a semi automatic cloth folding machine,which is portable and lightweight the machine has the backup battery and safe to use with a manual on and off.The cost of the machine is 6000 rs with a size of 1.5feet of 2 year warranty
 
-And the size of the Machine is of 1.5feet of width,1.5feet of length and 1.5 feet of height. We designed a cloth folding machine,that the machine folds clothes like t-shirts quickly,and has the warranty of 2 years.The budget of the machine is Rs.6000,and it is portable, lightweight
-it also has a backup battery,and It is made of safe system.
 
 
 ### Functions
 |sl.no|Functions|
 |-----|-----------|
-|1|Machin shuold be semi-automatic|
-|2|Dispense the cloths|
-|3|Store the cloth after the folding|
-|4|Other features|
-|5|Indication after sensing and indication after dispensing|
+|1|sense the cloths|
+|2|fold the cloth|
+|3|dispense and store the cloth|
+|4|Indication after sensing and indication after dispensing|
 
 # Problem definition 1.3c
-Design a semi automatic machine,we are building it in such a way that it can store clothes after folding,it also dispense the clothes to the storage basket.and it should have Other features and Machine should Indicate after folding is over and also Indicate After Dispensing.
-
-And the size of the Machine is of 1.5feet of width,1.5feet of length and 1.5 feet of height. We designed a cloth folding machine,that the machine folds clothes like t-shirts quickly,and has the warranty of 2 years.The budget of the machine is Rs.6000,and it is portable, lightweight
-it also has a backup battery,and It is made of safe system.
-
-Hostel is in need of cloth folding machine to fold clothes like t-shitrs
-we are building a cloth folding machine
-It fold clothes perfectly and lesser the burden of students of the hostel
-The machine folds clothes compactly and orderly
+Design a semi automatic cloth folding machine,which is portable and lightweight the machine has the backup battery and safe to use with a manual on and off.The cost of the machine is 6000 rs with a size of 1.5feet of 2 year warranty.and the machine should sense the cloth,fold the cloth,dispense and store the cloth after folding and indicate after dispensing.
