@@ -11,7 +11,8 @@
 
 # Function Tree
 
-![image](https://user-images.githubusercontent.com/119607564/209325616-84c10dd9-648b-46c1-bd67-f814468f42bc.png)
+![image](https://user-images.githubusercontent.com/119607564/209499480-166a8f2b-871d-401a-813a-52610388f82f.png)
+
 
 # Morphological chart
 
