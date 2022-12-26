@@ -31,6 +31,10 @@
 # Designs
 ## concept 1
 ![1671786371397](https://user-images.githubusercontent.com/119342581/209307230-d89e3ee5-342e-4209-9474-655a19533295.jpg)
+In this design we uded dc motor to flip the flaps of the cloth folding machine, we used the IR sensors for sensing the clothes to flip the cloth
+it is designed and programmed in such way that after some particular time the flap flips one after the another and after all the flaps flips
+the conveyor belt starts to work and starts to dispense the cloth to the storage basket
+ 
 
 ## concept 2
 ![1671786371413](https://user-images.githubusercontent.com/119342581/209307147-c0b098d8-9b07-4dd5-b165-1407a11f81dd.jpg)
