@@ -44,3 +44,5 @@ the conveyor belt starts to work and starts to dispense the cloth to the storage
 
 ## concept 4
 ![IMG-20221223-WA0007](https://user-images.githubusercontent.com/119342581/209307526-eb7ae0e6-2041-495d-9e6e-c3eb6a5abdc3.jpg)
+
+ The user clips the piece of clothing on two hooks and the item is pulled into the machine. Then a series of rollers and arms moves in all directions to straighten and fold it. The machine can fold shirts,trousers and dresses, but not small pieces of clothing like underwear or large items like sheets
