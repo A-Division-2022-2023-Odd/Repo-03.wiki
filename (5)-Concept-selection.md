@@ -51,5 +51,4 @@
 |1|cloth Sensing unit|
 |2|Cloth folding unit|
 |3|Cloth Dispensing Unit|
-|4|Cloth storage unit|
-|5|Indications|
+|4|Indications|
