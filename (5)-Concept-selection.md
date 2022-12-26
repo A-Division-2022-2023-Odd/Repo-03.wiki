@@ -43,7 +43,7 @@
 
 # Functional Clustering
 
-![image](https://user-images.githubusercontent.com/119607564/209481622-cfab99b1-c584-41d6-aded-2214a1d8adad.png)
+
 
 # Subsystems Identified
 |Sl.no|Subsystems|
