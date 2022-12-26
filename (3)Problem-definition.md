@@ -7,7 +7,7 @@ Vindya hostel is in need of Cloth Folding Machine to Ease their Work.
 |1|What should be the budget of the machine?|6000 thousand Rupees only|constraint|	
 |2|What type of clothes should the machine fold?|machine can fold T-shirts|objective|		
 |3|What should be the warranty of the machine?|2 years of Warranty|constraint|
-|4|How should be the machine,semi-automatic,automatic or manual?|Semi-automatic|function|	
+|4|Do you want machine to be,semi-automatic,automatic or manual?|Semi-automatic|objective|	
 |5|Machine should be Portable or non-portable?|Portable|objective|		
 |6|What should be the size of the product?|1.5feet*1.5feet*1.5feet|constraint|
 |7|what should be the Weight of the machine?|Lightweight|Objective|
