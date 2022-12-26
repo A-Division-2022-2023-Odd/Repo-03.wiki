@@ -154,8 +154,8 @@ WORKING PROTOTYPE VIDEO : (https://youtu.be/tm4zm0hK72k)
 
 
 # Design 4
-**Rohan Magadam,**
-**Roll no:38**
+**Rohan Magadum,**
+**Roll no:138**
 
 ![Screenshot (18)](https://user-images.githubusercontent.com/119342581/209470215-2b957571-6b48-4f78-ba2d-8ec1ee9ebf85.png)
 
