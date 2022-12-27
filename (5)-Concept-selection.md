@@ -53,3 +53,26 @@
 |2|Cloth folding unit|
 |3|Cloth Dispensing Unit|
 |4|Indications|
+
+# 
+|Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4 |  
+|------------|-------------|------------|---------------|
+|Spatial |   |   |   |  
+|Data |   |   |   |  
+|Material |   |   |   |  
+  
+  
+Subsystem 1|Subsystem 2| Subsystem 2 | Subsystem 3 |  
+Spatial |   |   |   |  
+Data |   |   |   |  
+Material |   |   |   |  
+  |   |   |   |  
+Subsystem 3 | Subsystem 1 | Subsystem 3 | Subsystem 4 |  
+Spatial |   |   |   |  
+Data |   |   |   |  
+Material |   |   |   |  
+  |   |   |   |  
+Subsystem 4 | Subsystem 1 | Subsystem 2 | Subsystem 3 |  
+Spatial |   |   |   |  
+Data |   |   |   |  
+Material |   |   |   |  
