@@ -6,6 +6,7 @@
 |safe system|6|
 |Backup battery|8|
 |manual on and off|6|
+
 # Pugh chart for the alternative designs
 |Design objectives|Weights|Concept 1|Concept 2|Concept 3|Concept 4|
 |---------|-------|--------|---------|---------|---------|
@@ -17,6 +18,7 @@
 |Score(-)||0|13|12|19|
 |Score(+)||0|28|23|16|
 |Total||0|15|11|-3|
+
 # Justifications
 |Design No.|Objective|Score Allocated|Justification for the score|
 |----------|----------|--------------|-------------------------|
