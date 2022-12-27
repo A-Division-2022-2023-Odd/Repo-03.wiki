@@ -51,30 +51,9 @@
 |-----|-----------|
 |1|cloth Sensing unit|
 |2|Cloth folding unit|
-|3|Cloth Dispensing Unit|
+|3|Cloth Dispensing Unit/Storage unit|
 |4|Indications|
 
 # Interaction Details
-|Subsystem1|Subsystem2|subsystem3|Subsystem4|
-|------------|-------------|------------|---------------|
-|Spatial|
-|Data|
-|Material| 
-  
-|Subsystem1|Subsystem2|Subsystem2|Subsystem4|
-|-----------|-----------|--------------|-------------|
-|Spatial|  
-|Data|  
-|Material|  
-  
-|Subsystem1|Subsystem2|Subsystem3|Subsystem4| 
-|------------|--------------|-------------|-------------|
-|Spatial|
-|Data|  
-|Material|  
-  
-|Subsystem1|Subsystem2|Subsystem3|Subsystem4| 
-|-------------|-------------|-------------|-------------|
-|Spatial|
-|Data|
-|Material|  
+
+![image](https://user-images.githubusercontent.com/119607564/209700077-883b3a22-f053-4a35-89cc-b58fb265821d.png)
