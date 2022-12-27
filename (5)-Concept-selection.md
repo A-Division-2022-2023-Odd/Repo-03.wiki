@@ -54,25 +54,27 @@
 |3|Cloth Dispensing Unit|
 |4|Indications|
 
-# 
-|Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4 |  
+# Interaction Details
+|Subsystem1|Subsystem2|subsystem3|Subsystem4|
 |------------|-------------|------------|---------------|
-|Spatial |   |   |   |  
-|Data |   |   |   |  
-|Material |   |   |   |  
+|Spatial|
+|Data|
+|Material| 
   
-  
-Subsystem 1|Subsystem 2| Subsystem 2 | Subsystem 3 |  
-Spatial |   |   |   |  
-Data |   |   |   |  
-Material |   |   |   |  
-  |   |   |   |  
-Subsystem 3 | Subsystem 1 | Subsystem 3 | Subsystem 4 |  
-Spatial |   |   |   |  
-Data |   |   |   |  
-Material |   |   |   |  
-  |   |   |   |  
-Subsystem 4 | Subsystem 1 | Subsystem 2 | Subsystem 3 |  
-Spatial |   |   |   |  
-Data |   |   |   |  
-Material |   |   |   |  
+|Subsystem1|Subsystem2|Subsystem2|Subsystem4|
+|-----------|-----------|--------------|-------------|
+|Spatial|  
+|Data|  
+|Material|  
+  
+|Subsystem1|Subsystem2|Subsystem3|Subsystem4| 
+|------------|--------------|-------------|-------------|
+|Spatial|
+|Data|  
+|Material|  
+  
+|Subsystem1|Subsystem2|Subsystem3|Subsystem4| 
+|-------------|-------------|-------------|-------------|
+|Spatial|
+|Data|
+|Material|  
