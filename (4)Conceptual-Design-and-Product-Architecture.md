@@ -29,6 +29,13 @@
 |5|_Indications_|Beep sound|Green light-Indication of Start|Vibration mode|Red light-indication of Stop/indicate the clothes get dispensed|
 |6|Mechanism of folding|Hinge bar linkage|Six-bar linkage|Scott-Russell's|Crank-rocker|
 
+# Subsystems Identified
+|Sl.no|Subsystems|
+|-----|-----------|
+|1|cloth Sensing unit|
+|2|Cloth folding unit|
+|3|Cloth Dispensing Unit/Storage unit|
+|4|Indications|
 
 # Designs
 ## concept 1
