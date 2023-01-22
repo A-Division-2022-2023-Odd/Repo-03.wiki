@@ -1,6 +1,17 @@
-# Sensing Unit
+# Sensing Unit Flowchart
 ![image](https://user-images.githubusercontent.com/119607564/213934548-2d09fd5d-b288-4d59-99f4-47ee9c16557f.png)
-# Folding Unit
+# Folding Unit Flowchart
 ![image](https://user-images.githubusercontent.com/119607564/213934663-7b81bca2-d071-4494-bfd7-8f2f7d3d352d.png)
-# Dispensing Unit
+# Dispensing Unit Flowchart
 ![image](https://user-images.githubusercontent.com/119607564/213934734-8265469c-a1d0-4fe1-a1bb-4ef346d655d4.png)
+
+# Bill of Materials
+|Sl.no|Materials required|Description for materials|Quantity|
+|------|-------------------|------------------------|-----------|
+|1|IR Sensor|Senses fast,Easier|1|
+|2|Push Button||1|
+|3|Dc motors||4|
+|4|Flip boards|40cm long and 50cm wide,1cm thick|2|
+|5|flip board|15cm long,16cm wide,1cm thick|1|
+|6|Conveyer belt|25cm long ,15cm wide and rough surface|1|
+|7|Arduino mega 2650|AT2650|1|
