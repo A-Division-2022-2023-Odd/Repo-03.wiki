@@ -5,6 +5,11 @@
 # Dispensing Unit Flowchart
 ![image](https://user-images.githubusercontent.com/119607564/213934734-8265469c-a1d0-4fe1-a1bb-4ef346d655d4.png)
 
+# Circuit Diagram
+## Sensing Unit
+![image](https://user-images.githubusercontent.com/119607564/213935908-c3fee6f6-d7fb-4fbc-af9b-81333db50213.png)
+
+
 # Bill of Materials
 |Sl.no|Materials required|Description for materials|Quantity|
 |------|-------------------|------------------------|-----------|
