@@ -15,6 +15,9 @@
 ## Dispensing Unit 
 ![image](https://user-images.githubusercontent.com/119521368/215820071-f465d89c-871a-478c-a544-c31386b61328.png)
 
+## Integrated Flowchart
+![image](https://user-images.githubusercontent.com/119588255/215829078-8d3caa90-7a4f-450f-8672-b1f1d44027f4.png)
+
 
 ## Integrated Circuit design 
 ![image](https://user-images.githubusercontent.com/119521368/215817861-4465442a-29ee-421a-a213-fe4a1d3bd936.png)
