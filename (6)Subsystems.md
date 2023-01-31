@@ -9,6 +9,13 @@
 ## Sensing Unit
 ![image](https://user-images.githubusercontent.com/119607564/213935908-c3fee6f6-d7fb-4fbc-af9b-81333db50213.png)
 
+## Folding Unit
+![image](https://user-images.githubusercontent.com/119521368/215819993-5cdd3363-8656-4734-a248-411b7a0fc8fb.png)
+
+## Dispensing Unit 
+![image](https://user-images.githubusercontent.com/119521368/215820071-f465d89c-871a-478c-a544-c31386b61328.png)
+
+
 ## Integrated Circuit design 
 ![image](https://user-images.githubusercontent.com/119521368/215817861-4465442a-29ee-421a-a213-fe4a1d3bd936.png)
 
