@@ -4,6 +4,8 @@
 ![image](https://user-images.githubusercontent.com/119607564/213934663-7b81bca2-d071-4494-bfd7-8f2f7d3d352d.png)
 # Dispensing Unit Flowchart
 ![image](https://user-images.githubusercontent.com/119607564/213934734-8265469c-a1d0-4fe1-a1bb-4ef346d655d4.png)
+# Integrated Flowchart
+![image](https://user-images.githubusercontent.com/119588255/215829078-8d3caa90-7a4f-450f-8672-b1f1d44027f4.png)
 
 # Circuit Diagram
 ## Sensing Unit
@@ -14,9 +16,6 @@
 
 ## Dispensing Unit 
 ![image](https://user-images.githubusercontent.com/119521368/215820071-f465d89c-871a-478c-a544-c31386b61328.png)
-
-## Integrated Flowchart
-![image](https://user-images.githubusercontent.com/119588255/215829078-8d3caa90-7a4f-450f-8672-b1f1d44027f4.png)
 
 
 ## Integrated Circuit design 
