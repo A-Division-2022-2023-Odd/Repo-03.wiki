@@ -9,6 +9,10 @@
 ## Sensing Unit
 ![image](https://user-images.githubusercontent.com/119607564/213935908-c3fee6f6-d7fb-4fbc-af9b-81333db50213.png)
 
+## Folding Unit
+![image](https://user-images.githubusercontent.com/119521368/215817861-4465442a-29ee-421a-a213-fe4a1d3bd936.png)
+
+
 # 3D Model 
 ![image](https://user-images.githubusercontent.com/119607564/215787276-b6cdb280-46bb-498a-9f5c-eb0677eef8fc.png)
 
