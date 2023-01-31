@@ -9,6 +9,10 @@
 ## Sensing Unit
 ![image](https://user-images.githubusercontent.com/119607564/213935908-c3fee6f6-d7fb-4fbc-af9b-81333db50213.png)
 
+# 3D Model 
+![image](https://user-images.githubusercontent.com/119607564/215787276-b6cdb280-46bb-498a-9f5c-eb0677eef8fc.png)
+
+
 
 # Bill of Materials
 |Sl.no|Materials required|Description for materials|Quantity|
