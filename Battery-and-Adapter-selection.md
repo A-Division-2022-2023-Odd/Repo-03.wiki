@@ -6,7 +6,8 @@
 ### =0.8* 5.887 *9.81
 ### =46.205 N
 ### 3.Torque=radius *horizontal force 
-### =0.002 * 46.205
-### =0.18 Nm
-### 4.Torque * factor of safety = 0.18 * 1.5
-### =0.27 
+### =0.2 * 46.205
+### =9.241
+### 4.Torque * factor of safety = 9.241 * 1.5
+### =13.86 ~ 13
+_**"DC MOTOR = 60 RPM"**_
