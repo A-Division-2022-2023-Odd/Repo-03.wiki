@@ -1,13 +1,16 @@
 # Battery Selection
+## length =50cm
+## breadth=50cm
+## height=0.08cm
 ### Mass=Density * volume
-### =7.85*(25 * 30 *1)
-### =5887.5g or 5.887kg
+### =7.85*(50 * 50 *0.08)
+### =1570g or 1.570kg
 ### 2.Horizontal Force=coefficient of friction * mass  *gravity
-### =0.8* 5.887 *9.81
-### =46.205 N
+### =0.8* 1.570 *9.81
+### =12.3214N
 ### 3.Torque=radius *horizontal force 
-### =0.2 * 46.205
-### =9.241
-### 4.Torque * factor of safety = 9.241 * 1.5
-### =13.86 ~ 13
+### =0.2 * 12.3214
+### =2.4643
+### 4.Torque * factor of safety =2.4643* 1.5
+### =3.694
 _**"DC MOTOR = 60 RPM"**_
