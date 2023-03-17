@@ -19,7 +19,7 @@
 |Score(+)||0|28|23|16|
 |Total||0|15|11|-3|
 
-# Justifications
+# Justifications for Scores given
 |Design No.|Objective|Score Allocated|Justification for the score|
 |----------|----------|--------------|-------------------------|
 |1|T-shirt Folding Type|Datum|
