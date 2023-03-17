@@ -1,7 +1,7 @@
 # Need Statement:
 Vindya hostel is in need of Cloth Folding Machine to Ease their Work.
 
-# 1.1 Question and Answer
+# 3.1 Question and Answer
 |sl. no|Questions|Answers|OCF|
 |-----|---------|-------|------|
 |1|What should be the budget of the machine?|6000 Rupees only|constraint|	
@@ -18,7 +18,7 @@ Vindya hostel is in need of Cloth Folding Machine to Ease their Work.
 |12|Any indications?|indicate after folding the clothes/after Dispensing the Clothes|function|
 |13|Do you want Automatic/Manual on and off|Manual|objective|
 
-# 1.2 Basic survey and Requirements
+# 3.2 Basic survey and Requirements
 |Sl.no|Observation from surveys|Requirements|
 |------|-----------------------|--------------|
 |1|Weight of machine|it should be Easy to carry and transportable|
@@ -26,7 +26,7 @@ Vindya hostel is in need of Cloth Folding Machine to Ease their Work.
 |3|Materials to be used|Materials used to build is lightweight|
 |4|No of clothes to be folded|the machine should fold one cloth at a time|
 
-# 1.3 identifying Clients Objectives
+# 3.3 identifying Clients Objectives
 step 1:Prepare a list of Design Objectives
 |Sl.no|objectives|
 |------|----------|
@@ -38,22 +38,22 @@ step 1:Prepare a list of Design Objectives
 |6|Folding of clothes should be quick|
 |7|Machine should have manual on and off system|
 
-# Problem definition 1.3a
+# Problem definition version 1.1
 Design a semi automatic cloth folding machine,which is portable and lightweight the machine has the backup battery and safe to use with a manual on and off
 
-###   Constraints
+### 3.4 Identifying Constraints
 |Sl.no|constraints|
 |-----|-----------|
 |1|Warranty of the machine|
 |2|Size of the product
 |3|Budget of the machine|
 
-# Problem definition 1.3b
+# Problem definition version 1.2
 Design a semi automatic cloth folding machine,which is portable and lightweight the machine has the backup battery and safe to use with a manual on and off.The cost of the machine is 6000 rs with a size of 1.5feet of 2 year warranty
 
 
 
-### Functions
+###3.5 Establishing Functions
 |sl.no|Functions|
 |-----|-----------|
 |1|sense the cloths|
@@ -61,5 +61,5 @@ Design a semi automatic cloth folding machine,which is portable and lightweight 
 |3|dispense and store the cloth|
 |4|Indication after sensing and indication after dispensing|
 
-# Problem definition 1.3c
-Design a semi automatic cloth folding machine,which is portable and lightweight the machine has the backup battery and safe to use with a manual on and off.The cost of the machine is 6000 rs with a size of 1.5feet of 2 year warranty.and the machine should sense the cloth,fold the cloth,dispense and store the cloth after folding and indicate after dispensing.
+# Problem definition version 1.3
+Design a semi automatic cloth folding machine, which is portable and lightweight the machine has the backup battery and safe to use with a manual on and off.The cost of the machine is 6000 rs with a size of 1.5feet of 2 year warranty.and the machine should sense the cloth,fold the cloth,dispense and store the cloth after folding and indicate after dispensing.
