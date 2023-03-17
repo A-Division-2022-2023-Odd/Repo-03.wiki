@@ -39,8 +39,13 @@ _`Dispensing Unit`_
 |------|-------------------|------------------------|-----------|
 |1|IR Sensor|Senses fast,Easier|1|
 |2|Push Button||1|
-|3|Dc motors||4|
-|4|Flip boards|40cm long and 50cm wide,1cm thick|2|
-|5|flip board|15cm long,16cm wide,1cm thick|1|
-|6|Conveyer belt|25cm long ,15cm wide and rough surface|1|
+|3|Dc motors|600 RPM|2|
+|4|Foam sheets(Flip boards)|40cm long and 50cm wide,1cm thick|2|
+|5|Foam sheet(flip board)|15cm long,16cm wide,1cm thick|1|
+|6|Conveyer belt|2 meter, rough surface|1|
 |7|Arduino mega 2650|AT2650|1|
+|8|Nuts and bolts|4mm * 20mm|30|
+|9|Hinges|3 inches|5|
+|10|L-clamps|2 inches|3|
+|11|Stepper Motor||3|
+
