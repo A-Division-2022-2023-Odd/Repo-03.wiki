@@ -38,24 +38,24 @@
 |4|Indications|
 
 # Designs
-## concept 1
+## Design 1
 ![1671786371397](https://user-images.githubusercontent.com/119342581/209307230-d89e3ee5-342e-4209-9474-655a19533295.jpg)
 In this design we used dc motor to flip the flaps of the cloth folding machine, we used the IR sensors for sensing the clothes to flip the cloth
 it is designed and programmed in such way that after some particular time the flap flips one after the another and after all the flaps flips
 the conveyor belt starts to work and starts to dispense the cloth to the storage basket
  
-## concept 2
+## Design 2
 ![1671786371413](https://user-images.githubusercontent.com/119342581/209307147-c0b098d8-9b07-4dd5-b165-1407a11f81dd.jpg)
 
 This is a Design of Cloth Folding Machine. Here, this method used Stepper Motor for Fliping of Board and then Folding of Clothes. And while Dispensing, the Board act as the Dispenser i.e the board Flips and stored in a storage Box.
 
-## concept 3
+## Design 3
 ![1671786371429](https://user-images.githubusercontent.com/119342581/209306984-195e2b52-9aaa-4690-a65a-fa054e3cbcd4.jpg)
 
 This Machine runs on the Mechanism of Servo Motor. Servo motor helps to Flip the Boards , and IR sensor Senses the Clothes and after Folding the machine Splits into two parts and this method is Split dispenser and Stored in Storage box.
 
 
-## concept 4
+## Design 4
 ![IMG-20221223-WA0007](https://user-images.githubusercontent.com/119342581/209307526-eb7ae0e6-2041-495d-9e6e-c3eb6a5abdc3.jpg)
 
  The user clips the piece of clothing on two hooks and the item is pulled into the machine. Then a series of rollers and arms moves in all directions to straighten and fold it. The machine can fold shirts, but not small pieces of clothing like underwear or large items like sheets
