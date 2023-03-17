@@ -53,7 +53,7 @@ Design a semi automatic cloth folding machine,which is portable and lightweight 
 
 
 
-###3.5 Establishing Functions
+### 3.5 Establishing Functions
 |sl.no|Functions|
 |-----|-----------|
 |1|sense the cloths|
