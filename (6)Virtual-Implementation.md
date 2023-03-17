@@ -19,7 +19,7 @@ _`Dispensing Unit`_
 ![image](https://user-images.githubusercontent.com/119607564/213935908-c3fee6f6-d7fb-4fbc-af9b-81333db50213.png)
 
 ## Folding Unit
-![image](https://user-images.githubusercontent.com/119521368/215819993-5cdd3363-8656-4734-a248-411b7a0fc8fb.png)
+![image](https://user-images.githubusercontent.com/119607564/226054924-67110cec-3fd8-4b25-a74d-b89eddc048a8.png)
 
 ## Dispensing Unit 
 ![image](https://user-images.githubusercontent.com/119521368/215820071-f465d89c-871a-478c-a544-c31386b61328.png)
