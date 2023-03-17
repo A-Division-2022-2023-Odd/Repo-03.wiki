@@ -1,16 +1,22 @@
 # Battery Selection
-## length =50cm
-## breadth=50cm
-## height=0.08cm
-### Mass=Density * volume
-### =7.85*(50 * 50 *0.08)
-### =1570g or 1.570kg
-### 2.Horizontal Force=coefficient of friction * mass  *gravity
-### =0.8* 1.570 *9.81
-### =12.3214N
-### 3.Torque=radius *horizontal force 
-### =0.2 * 12.3214
-### =2.4643
-### 4.Torque * factor of safety =2.4643* 1.5
-### =3.694
-_**"DC MOTOR = 60 RPM"**_
+* length =50cm
+* breadth=50cm
+* height=0.08cm
+* Mass=Density * volume
+> =7.85*(50 * 50 *0.08)
+> =1570g or 1.570kg
+* 2.Horizontal Force=coefficient of friction * mass  *gravity
+> =0.8* 1.570 *9.81
+> ==0.8* 1.570 *9.81
+> =12.3214N
+* 3.Torque=radius *horizontal force 
+> =0.2 * 12.3214
+> =2.4643
+* 4.Torque * factor of safety =2.4643* 1.5
+> =3.694
+* _**"Dc MOTOR = 60 RPM"**_
+
+# Adapter Selection
+* COMPONENT VOLTAGE CURRENT CURRENT*FACTOR OF SAFETY(1.2) 
+* Arduino mega 12v 100mA 120mA 
+* Dc motor (60 RPM) 12v,1.5A, 18W power
