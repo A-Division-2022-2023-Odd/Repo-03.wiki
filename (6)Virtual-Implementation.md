@@ -22,7 +22,7 @@ _`Dispensing Unit`_
 ![image](https://user-images.githubusercontent.com/119607564/226054924-67110cec-3fd8-4b25-a74d-b89eddc048a8.png)
 
 ## Dispensing Unit 
-![image](https://user-images.githubusercontent.com/119521368/215820071-f465d89c-871a-478c-a544-c31386b61328.png)
+![image](https://user-images.githubusercontent.com/119607564/226056150-d9715da8-388b-4040-a7d8-c0a41dfcd2a4.png)
 
 
 ## Integrated Circuit design 
