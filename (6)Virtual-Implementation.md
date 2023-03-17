@@ -1,9 +1,16 @@
-# Sensing Unit Flowchart
+# Flowchart
+_`Sensing Unit`_
+
 ![image](https://user-images.githubusercontent.com/119607564/213934548-2d09fd5d-b288-4d59-99f4-47ee9c16557f.png)
-# Folding Unit Flowchart
+
+_`Folding Unit`_
+
 ![image](https://user-images.githubusercontent.com/119607564/213934663-7b81bca2-d071-4494-bfd7-8f2f7d3d352d.png)
-# Dispensing Unit Flowchart
+
+_`Dispensing Unit`_
+
 ![image](https://user-images.githubusercontent.com/119607564/213934734-8265469c-a1d0-4fe1-a1bb-4ef346d655d4.png)
+
 # Integrated Flowchart
 ![image](https://user-images.githubusercontent.com/119588255/215829078-8d3caa90-7a4f-450f-8672-b1f1d44027f4.png)
 
