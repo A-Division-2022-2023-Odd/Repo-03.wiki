@@ -1,4 +1,4 @@
-# Assign weights to the objectives
+# 5.1 Assign weights to the objectives
 |Objectives|Weights|
 |----------|-------|
 |T-shirt folding type|8|
@@ -7,7 +7,7 @@
 |Backup battery|8|
 |manual on and off|6|
 
-# Pugh chart for the alternative designs
+# 5.2 Pugh chart for the alternative designs
 |Design objectives|Weights|Concept 1|Concept 2|Concept 3|Concept 4|
 |---------|-------|--------|---------|---------|---------|
 |T-shirt Folding Type|8|Datum|+|+|+|
@@ -19,7 +19,7 @@
 |Score(+)||0|28|23|16|
 |Total||0|15|11|-3|
 
-# Justifications for Scores given
+# 5.3 Justifications for Scores given
 |Design No.|Objective|Score Allocated|Justification for the score|
 |----------|----------|--------------|-------------------------|
 |1|T-shirt Folding Type|Datum|
@@ -43,12 +43,12 @@
 ||backup battery|-|cannot use for Long time|
 ||Manual On and off|-|Automatic but costlier|
 
-# Functional Clustering
+# 5.4 Functional Clustering
 
 ![image](https://user-images.githubusercontent.com/119607564/209505279-95f037b6-b067-4644-b303-5cc3856a6cf8.png)
 
 
-# Subsystems Identified
+# 5.5 Subsystems Identified
 |Sl.no|Subsystems|
 |-----|-----------|
 |1|cloth Sensing unit|
@@ -56,10 +56,10 @@
 |3|Cloth Dispensing Unit/Storage unit|
 |4|Indications|
 
-# Selected design
+# 5.6 Selected design
 ![IMG-20221227-WA0043](https://user-images.githubusercontent.com/119607564/209704045-51217a02-6acf-4527-86a8-cf6ac660912f.jpg)
 
 
-# Interaction between Subsystems
+# 5.7 Interaction between Subsystems
 
 ![image](https://user-images.githubusercontent.com/119607564/209700077-883b3a22-f053-4a35-89cc-b58fb265821d.png)
