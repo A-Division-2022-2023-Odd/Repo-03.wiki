@@ -9,26 +9,20 @@
 
 Volume 1 = 0.60 x 0.60x 0.008 = 0.00288m^3
 
-Volume 2 = 0.60 x 0.60 x 0.01 = 0.00360m^3
+Volume 2 = 0.60 x 0.60 x 0.004 =0.00144m^3
 
-Volume 3 = 0.60 x 0.60 x 0.004 =0.00144m^3
-
-Volume 4 = 0.60 x 0.60 x 0.005 =0.00180m^3
+Volume 3 = 0.60 x 0.60 x 0.005 =0.00180m^3
 
 Weight1 = Density x volume = 1200 x 0.00288 = 3.4560kg
 
-Weight2 = Density x volume = 1200 x 0.00360 = 4.320 kg
+Weight2 = Density x volume = 1200 x 0.00144 = 1.7280kg
 
-Weight3 = Density x volume = 1200 x 0.00144 = 1.7280kg
-
-Weight4 = Density x volume = 1200 x 0.00180 = 2.1600kg
+Weight3 = Density x volume = 1200 x 0.00180 = 2.1600kg
 
 Total Embodied Energy = Unit embodied Energy x Weight
 
 Total Embodied Energy 1 = Unit embodied Energy x Weight = 117 x 3.4560 = 404.35 MJ
 
-Total Embodied Energy 2 = Unit embodied Energy x Weight = 117 x 4.320 = 505.44 MJ
+Total Embodied Energy 2 = Unit embodied Energy x Weight = 117 x 1.7280 = 202.1760 MJ
 
-Total Embodied Energy 3 = Unit embodied Energy x Weight = 117 x 1.7280 = 202.1760 MJ
-
-Total Embodied Energy 4 = Unit embodied Energy x Weight = 117 x 2.1600 = 252.7200 MJ
+Total Embodied Energy 3 = Unit embodied Energy x Weight = 117 x 2.1600 = 252.7200 MJ
