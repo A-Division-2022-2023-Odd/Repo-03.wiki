@@ -51,5 +51,5 @@ _`Dispensing Unit`_
 |8|Nuts and bolts|4mm * 20mm|30|
 |9|Hinges|3 inches|5|
 |10|L-clamps|2 inches|3|
-|11|Stepper Motor||3|
+|11|Servo Motor||3|
 
